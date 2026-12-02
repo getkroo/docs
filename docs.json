@@ -40,6 +40,14 @@
               "GET /schedule_files/{id}",
               "DELETE /schedule_files/{id}"
             ]
+          },
+          {
+            "group": "Projects",
+            "pages": [
+              "GET /projects",
+              "POST /projects",
+              "GET /projects/{id}"
+            ]
           }
         ]
       }

@@ -43,6 +43,7 @@ The site has a single **API Reference** tab:
 - **Authentication**: `POST /oauth/token`
 - **Sync Status**: `GET /sync_status`
 - **Schedule Files**: list, upload, get, and delete schedule files
+- **Projects**: list, create, and get projects (a project's `id` is the `customer_project_id` for schedule file uploads)
 
 ### Content Patterns
 - All content files use `.mdx` format (MDX = Markdown + JSX)
